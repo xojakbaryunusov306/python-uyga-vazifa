@@ -1,0 +1,5 @@
+print("Ism: Yunusaliyev Xojakbar")
+print("Yosh: 20")
+print("Manzil: Toshkent shaxi, O'zbekiston")
+print("Oqish joy:Toshkent Davlat Iqtisodiyot Universiteti")
+print("Kursi: Axborot xavfsizligi 3-bosiqch talabasi")
